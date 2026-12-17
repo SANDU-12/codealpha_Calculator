@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#062b3a">
+  <title>Nova Calculator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video class="sea-video" autoplay muted loop playsinline preload="metadata"
+         poster="https://images.pexels.com/photos/1005417/pexels-photo-1005417.jpeg?auto=compress&cs=tinysrgb&w=1920">
+    <source src="https://videos.pexels.com/video-files/28457139/28457139-hd_1920_1080_30fps.mp4" type="video/mp4">
+  </video>
+  <div class="video-overlay" aria-hidden="true"></div>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Nova Calculator home">
+        <span>CALCNOVA<span class="brand-light"> - Your Smart and Simple Calculator for Quick, Easy, and Accurate Calculations</span></span>
+      </a>
+      
+    </header>
+
+    <section class="workspace">
+      
+
+      <div class="calculator-column">
+      <section class="calculator-card" aria-label="Calculator">
+        <div class="calculator-head">
+          <div>
+            <p class="mini-label">CALCULATOR</p>
+          </div>
+          <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="Toggle light theme" title="Toggle theme">☼</button>
+        </div>
+
+        <div class="display" aria-live="polite" aria-atomic="true">
+          <div class="expression" id="expression">Start Calculations</div>
+          <div class="result" id="display">0</div>
+        </div>
+
+        <div class="keypad">
+          <button class="key key-function" data-action="clear">AC</button>
+          <button class="key key-function" data-action="delete" aria-label="Delete last digit">⌫</button>
+          <button class="key key-function" data-action="percent">%</button>
+          <button class="key key-operator" data-operator="÷">÷</button>
+
+          <button class="key" data-number="7">7</button>
+          <button class="key" data-number="8">8</button>
+          <button class="key" data-number="9">9</button>
+          <button class="key key-operator" data-operator="×">×</button>
+
+          <button class="key" data-number="4">4</button>
+          <button class="key" data-number="5">5</button>
+          <button class="key" data-number="6">6</button>
+          <button class="key key-operator" data-operator="−">−</button>
+
+          <button class="key" data-number="1">1</button>
+          <button class="key" data-number="2">2</button>
+          <button class="key" data-number="3">3</button>
+          <button class="key key-operator" data-operator="+">+</button>
+
+          <button class="key key-function" data-action="sign">+/_</button>
+          <button class="key" data-number="0">0</button>
+          <button class="key" data-action="decimal">.</button>
+          <button class="key key-equals" data-action="equals">=</button>
+        </div>
+
+       
+      </section>
+
+      <aside class="history-card">
+        <div class="history-heading">
+          <div>
+            <h2>Recent history</h2>
+          </div>
+          <button id="clearHistory" class="text-button" type="button">Clear</button>
+        </div>
+        <div id="historyList" class="history-list">
+          <div class="empty-history">
+            <p>Your calculations will appear here.</p>
+          </div>
+        </div>
+      </aside>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <span>© <span id="year"></span> CALCNOVA</span>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
